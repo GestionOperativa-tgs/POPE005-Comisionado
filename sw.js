@@ -1,5 +1,5 @@
 // Service worker: guarda la app en el teléfono para usarla sin señal.
-const V = 'comisionado-v1';
+const V = 'comisionado-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'js/app.js', 'js/db.js', 'js/pdf.js', 'js/catalog.js', 'js/logo.js',
   'lib/jspdf.umd.min.js', 'lib/qrcode.js', 'img/icon-192.png', 'img/icon-512.png', 'img/logo-tgs.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
